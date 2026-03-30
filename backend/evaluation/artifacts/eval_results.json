@@ -1,0 +1,93 @@
+{
+  "timestamp": "2026-03-28T09:30:06.329795+00:00",
+  "scenarios": [
+    {
+      "scenario_id": "scenario_mfp_highvolume",
+      "query": "мфу для большого потока документов",
+      "metrics": {
+        "baseline": {
+          "ndcg_10": 0.9951,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        },
+        "hybrid": {
+          "ndcg_10": 1.0,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        },
+        "personalized": {
+          "ndcg_10": 0.9911,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        }
+      },
+      "improvement": {
+        "ndcg_lift": -0.004,
+        "mrr_lift": 0.0
+      }
+    },
+    {
+      "scenario_id": "scenario_ap_warehouse",
+      "query": "точка доступа для склада",
+      "metrics": {
+        "baseline": {
+          "ndcg_10": 1.0,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        },
+        "hybrid": {
+          "ndcg_10": 1.0,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        },
+        "personalized": {
+          "ndcg_10": 1.0,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        }
+      },
+      "improvement": {
+        "ndcg_lift": 0.0,
+        "mrr_lift": 0.0
+      }
+    },
+    {
+      "scenario_id": "scenario_chair_allday",
+      "query": "удобное кресло на весь день",
+      "metrics": {
+        "baseline": {
+          "ndcg_10": 0.9931,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        },
+        "hybrid": {
+          "ndcg_10": 0.9931,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        },
+        "personalized": {
+          "ndcg_10": 0.9931,
+          "mrr": 1.0,
+          "precision_5": 1.0,
+          "recall_10": 1.0
+        }
+      },
+      "improvement": {
+        "ndcg_lift": 0.0,
+        "mrr_lift": 0.0
+      }
+    }
+  ],
+  "summary": {
+    "avg_ndcg_lift": -0.0013,
+    "avg_mrr_lift": 0.0
+  }
+}

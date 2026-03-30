@@ -1,0 +1,92 @@
+[
+  {
+    "id": "user_procurement_01",
+    "name": "Елена Петрова",
+    "role": "Специалист по закупкам",
+    "department": "Административный отдел",
+    "short_term": {
+      "recent_queries": ["мфу для офиса", "лазерный принтер сетевой", "картридж для kyocera"],
+      "recent_categories": ["Оргтехника", "Расходные материалы"],
+      "recent_brands": ["Kyocera", "Canon"]
+    },
+    "long_term": {
+      "preferred_categories": {
+        "Оргтехника": 0.85,
+        "Расходные материалы": 0.65,
+        "Компьютерное оборудование": 0.20,
+        "Офисная мебель": 0.10,
+        "Сетевое оборудование": 0.05
+      },
+      "preferred_brands": {
+        "Kyocera": 0.90,
+        "Canon": 0.75,
+        "Ricoh": 0.40,
+        "HP": 0.35,
+        "Xerox": 0.30
+      },
+      "price_sensitivity": 0.6,
+      "quality_preference": 0.8
+    },
+    "confidence": 0.85
+  },
+  {
+    "id": "user_it_admin_01",
+    "name": "Дмитрий Козлов",
+    "role": "Системный администратор",
+    "department": "IT-отдел",
+    "short_term": {
+      "recent_queries": ["wifi точка доступа для склада", "коммутатор poe управляемый", "vpn маршрутизатор"],
+      "recent_categories": ["Сетевое оборудование", "Компьютерное оборудование"],
+      "recent_brands": ["MikroTik", "Ubiquiti"]
+    },
+    "long_term": {
+      "preferred_categories": {
+        "Сетевое оборудование": 0.90,
+        "Компьютерное оборудование": 0.60,
+        "Оргтехника": 0.15,
+        "Офисная мебель": 0.05,
+        "Расходные материалы": 0.05
+      },
+      "preferred_brands": {
+        "MikroTik": 0.90,
+        "Ubiquiti": 0.85,
+        "TP-Link": 0.40,
+        "D-Link": 0.30,
+        "Zyxel": 0.35
+      },
+      "price_sensitivity": 0.4,
+      "quality_preference": 0.9
+    },
+    "confidence": 0.82
+  },
+  {
+    "id": "user_office_mgr_01",
+    "name": "Ольга Сидорова",
+    "role": "Офис-менеджер",
+    "department": "Хозяйственный отдел",
+    "short_term": {
+      "recent_queries": ["кресло эргономичное", "стол офисный", "бумага а4"],
+      "recent_categories": ["Офисная мебель", "Расходные материалы"],
+      "recent_brands": ["Chairman", "Metta"]
+    },
+    "long_term": {
+      "preferred_categories": {
+        "Офисная мебель": 0.90,
+        "Расходные материалы": 0.70,
+        "Оргтехника": 0.20,
+        "Компьютерное оборудование": 0.10,
+        "Сетевое оборудование": 0.05
+      },
+      "preferred_brands": {
+        "Chairman": 0.85,
+        "Metta": 0.80,
+        "Бюрократ": 0.60,
+        "SvetoCopy": 0.40,
+        "Ballet": 0.30
+      },
+      "price_sensitivity": 0.7,
+      "quality_preference": 0.7
+    },
+    "confidence": 0.78
+  }
+]
